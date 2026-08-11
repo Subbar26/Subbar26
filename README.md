@@ -1,84 +1,82 @@
 # Jesús David Ramírez Celis
 
-**Systems Engineer · Backend Developer**
+**Ingeniero de Sistemas · Desarrollo Backend**
 Universidad Industrial de Santander · Bucaramanga, Colombia
 
-Systems Engineer specialized in backend development with Java and Spring Boot,
-with experience in modular architectures, microservices, hexagonal architecture
-and DDD Lite, applying SOLID principles and Clean Code. Experience in software
-reengineering over legacy systems in production: reverse engineering,
-restructuring, centralized access control verified against OWASP ASVS, and
-performance and memory optimization backed by measurement. I work with Spring Boot
-on the backend and React, TypeScript or Astro on the frontend, with PostgreSQL,
-MySQL and Supabase for data, containerization with Docker and CI/CD through GitHub
-Actions. I apply the complete software development life cycle: requirements
-analysis, UML diagramming, SCRUM with Jira, automated testing (load, end-to-end
-and memory profiling), and cloud deployment.
+Ingeniero de Sistemas orientado al desarrollo backend con Java y Spring Boot.
+Experiencia en el diseño e implementación de APIs REST y microservicios mediante
+arquitecturas modulares y hexagonales, aplicando DDD-lite, principios SOLID y Clean
+Code. Manejo de bases de datos relacionales, pruebas automatizadas, Docker e
+integración continua con GitHub Actions. Experiencia adicional en mantenimiento y
+reingeniería de sistemas legados en producción, aportando correcciones y mejoras
+dentro de equipos de desarrollo colaborativo.
 
-## 🌐 Socials
+## 🌐 Contacto
 
-[![Email](https://img.shields.io/badge/Email-davidramcel1408%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:davidramcel1408@gmail.com)
+[![Correo](https://img.shields.io/badge/Correo-davidramcel1408%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:davidramcel1408@gmail.com)
 
 ---
 
-## 💼 Featured Work
+## 💼 Trabajo destacado
 
-### Reengineering of the COMA platform — Undergraduate thesis
-Institutional web platform of Universidad Industrial de Santander, **running in
-production**. Java with JSP and Servlets on Tomcat 9, MySQL, 3,700+ commits and
-40+ contributors.
+### Reingeniería de la plataforma COMA — Trabajo de grado
+Plataforma web institucional de la Universidad Industrial de Santander, **en
+producción**. Java con JSP y Servlets sobre Tomcat 9, MySQL, más de 3.700 commits
+y 40 colaboradores.
 
-The system loaded the full menu tree into every user session and resolved access
-control file by file. I redesigned storage into centralized in-memory managers and
-moved all authorization into a single servlet filter with deny-by-default.
+El sistema cargaba el árbol de menús completo en la sesión de cada usuario y
+resolvía el control de acceso archivo por archivo. Rediseñé el almacenamiento
+hacia gestores centralizados en memoria y moví toda la autorización a un filtro de
+servlet con denegación por defecto.
 
-| Metric | Before | After |
+| Métrica | Antes | Después |
 |---|---|---|
-| Total heap | 1.40 GB | **69 MB** — 95.2% less |
-| Memory per session | 289.59 KB | **12.45 KB** — 95.7% less |
-| Live objects | 47.4 M | **1.1 M** |
-| Authentication latency | server crashed under load | **16–28 ms** |
+| Heap total | 1,40 GB | **69 MB** — 95,2 % menos |
+| Memoria por sesión | 289,59 KB | **12,45 KB** — 95,7 % menos |
+| Objetos vivos | 47,4 M | **1,1 M** |
+| Latencia de autenticación | el servidor caía bajo carga | **16–28 ms** |
 
-Also fixed the database connection pool exhaustion that brought the server down
-under moderate load, and verified the new access control against **OWASP ASVS**.
+También corregí el agotamiento del pool de conexiones que tumbaba el servidor bajo
+carga moderada, y verifiqué el nuevo control de acceso contra **OWASP ASVS**.
 
-**Tooling built and left to the research group:**
-- **SISIFO** — Performance and memory testing environment. Deploys the platform
-  and its database in isolated Docker containers, one pair per repository branch,
-  and compares two versions under identical load across seven concurrency levels.
-- **cachama** — Builds the dependency graph between platform services. Beyond the
-  inventory, it surfaced dead services that were never retired.
-- **coma-tests** — Automated end-to-end test suite covering the platform's main
-  flows, including verification that access control does not break legitimate use.
+**Herramientas construidas para el grupo de investigación:**
+- **SISIFO** — Entorno de pruebas de rendimiento y memoria. Despliega la plataforma
+  y su base de datos en contenedores Docker aislados, una pareja por rama, y
+  compara dos versiones bajo la misma carga en siete niveles de concurrencia.
+- **cachama** — Construye el grafo de dependencias entre servicios. Además del
+  inventario, reveló servicios muertos que nunca se retiraron.
+- **coma-tests** — Suite de pruebas end-to-end automatizadas de los flujos
+  principales, incluida la verificación de que el control de acceso no rompe el
+  acceso legítimo.
 
-### MegaCerámica — Production web application
+### MegaCerámica — Aplicación en producción
 [megaceramica.co](https://megaceramica.co) · Astro 5 · Supabase · Cloudinary · Vercel
 
-Catalog and admin panel built for a real client. Hybrid architecture: static
-public catalog for maximum performance, SSR admin panel. Includes a selective
-publishing flow that diffs working tables against public tables, and an automatic
-product image generator built with Sharp.
+Catálogo y panel de administración para un cliente real. Arquitectura híbrida:
+catálogo público estático para máximo rendimiento, panel de administración en SSR.
+Incluye un flujo de publicación selectiva que compara tablas de trabajo contra
+tablas públicas, y un generador automático de imágenes de producto con Sharp.
 
-### CALUMET Research Group — Legacy system development
-Active member resolving issues on the COMA platform within a 40+ person team:
-issue-driven workflow, branch per incident, pull requests and code review. Fixed
-an XSS vulnerability, duplicate records in the public search engines, and the
-login routine.
+### Grupo CALUMET — Desarrollo sobre sistemas legados
+Miembro activo resolviendo issues de la plataforma COMA dentro de un equipo de más
+de 40 personas: flujo por issues, rama por incidencia, pull requests y revisión de
+código. Corregí una vulnerabilidad XSS, duplicidad de registros en los buscadores
+públicos y la rutina de inicio de sesión.
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Stack
 
-**Backend** Java · Spring Boot · JSP & Servlets · Hexagonal Architecture · DDD Lite · SOLID
+**Backend** Java · Spring Boot · APIs REST · Microservicios · Arquitectura hexagonal · DDD-lite · SOLID
 **Frontend** TypeScript · JavaScript · React · Astro · Tailwind CSS
-**Data** PostgreSQL · MySQL · Supabase
-**DevOps** Docker · GitHub Actions · Vercel · Tomcat · Ant
-**Quality** Load testing · End-to-end testing · Memory profiling (Eclipse MAT) · OWASP ASVS
-**Process** SCRUM with Jira · UML · Git · Clean Code
+**Datos** PostgreSQL · MySQL · Supabase
+**DevOps** Docker · GitHub Actions · Vercel · Tomcat
+**Calidad** Pruebas automatizadas · Pruebas de carga · E2E · Perfilado de memoria · OWASP ASVS
+**Proceso** SCRUM con Jira · UML · Git · Clean Code
 
 ---
 
-# 📊 GitHub Stats
+# 📊 Estadísticas
 
 ![](https://github-readme-stats.vercel.app/api?username=Subbar26&theme=graywhite&hide_border=false&include_all_commits=true&count_private=true)<br/>
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=Subbar26&theme=graywhite&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
